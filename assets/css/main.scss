@@ -384,9 +384,9 @@ figure.highlight {
 /* Work / Focus cards (Runlayer quiet surface cards) */
 .rl-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 1rem;
-  margin: 1.5rem 0 2rem;
+  margin: 1.5rem 0 2.25rem;
 }
 
 .rl-card {
@@ -413,6 +413,65 @@ figure.highlight {
     font-size: 0.92rem;
     line-height: 1.55;
     color: var(--rl-ink-secondary);
+  }
+}
+
+/* Experience timeline */
+.rl-timeline {
+  margin: 1.25rem 0 2.25rem;
+}
+
+.rl-role {
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--rl-line);
+
+  &:first-child {
+    padding-top: 0.25rem;
+  }
+
+  &:last-child {
+    border-bottom: 0;
+  }
+
+  &__header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.5rem;
+    margin-bottom: 0.2rem;
+  }
+
+  &__company {
+    font-size: 1.02rem;
+    font-weight: 500;
+    color: var(--rl-ink);
+    letter-spacing: -0.01em;
+  }
+
+  &__dates {
+    font-family: $monospace;
+    font-size: 0.78rem;
+    color: var(--rl-ink-secondary);
+  }
+
+  &__title {
+    margin: 0 0 0.45rem !important;
+    font-size: 0.92rem !important;
+    font-weight: 500;
+    color: var(--rl-ink) !important;
+  }
+
+  &__prev {
+    font-weight: 400;
+    color: var(--rl-ink-secondary);
+  }
+
+  &__summary {
+    margin: 0 !important;
+    font-size: 0.92rem !important;
+    line-height: 1.58;
+    color: var(--rl-ink-secondary) !important;
   }
 }
 

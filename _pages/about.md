@@ -16,5 +16,5 @@ My day-to-day sits at the intersection of engineering, security, and enterprise 
 ## Elsewhere
 
 - **Work:** [Runlayer](https://www.runlayer.com)
+- **LinkedIn:** [linkedin.com/in/kirktd](https://www.linkedin.com/in/kirktd/)
 - **Code:** [github.com/ocap-kirk](https://github.com/ocap-kirk)
-- **Email:** [thomas@runlayer.com](mailto:thomas@runlayer.com)

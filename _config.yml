@@ -48,7 +48,6 @@ author:
   name: "Thomas Kirk"
   avatar: "/assets/images/avatar.svg"
   bio: "Director of Field Engineering at Runlayer. Helping teams ship and govern AI in production."
-  location: ""
   links:
     - label: "Runlayer"
       icon: "fas fa-fw fa-arrow-up-right-from-square"

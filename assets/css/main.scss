@@ -199,13 +199,11 @@ input:focus-visible {
 
 /* Editorial intro on homepage (Runlayer ink-vs-muted hierarchy) */
 .rl-intro {
-  margin-bottom: 2.75rem;
-  padding-bottom: 2rem;
-  border-bottom: 1px solid var(--rl-line);
+  margin-bottom: 2.5rem;
 
   &__headline {
     margin: 0 0 1rem;
-    font-size: 2rem;
+    font-size: clamp(1.65rem, 2.6vw, 2.05rem);
     line-height: 1.18;
     font-weight: 400;
     letter-spacing: -0.03em;
@@ -386,7 +384,7 @@ figure.highlight {
 /* Work / Focus cards (Runlayer quiet surface cards) */
 .rl-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 1rem;
   margin: 1.5rem 0 2rem;
 }
@@ -450,6 +448,11 @@ figure.highlight {
   footer {
     padding-top: 1.75rem;
     padding-bottom: 1.75rem;
+  }
+
+  .page__footer-follow li {
+    text-transform: none;
+    font-size: 0.8rem;
   }
 
   a {

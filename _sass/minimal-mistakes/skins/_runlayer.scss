@@ -1,0 +1,70 @@
+/* ==========================================================================
+   Runlayer skin for Minimal Mistakes
+   Palette & typographic tokens aligned with runlayer.com:
+   - Surfaces: #FFFFFF canvas, #F2F2F2 / #FAFAF9 / #F5F5F4 secondary surfaces
+   - Ink: #111111 primary, #6B6B6B secondary, #EAEAEA / #E7E5E4 hairlines
+   - Strict zero-purple palette across UI, accents, and syntax highlighting
+   ========================================================================== */
+
+/* Typography */
+$sans-serif: "Geist", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif !default;
+$sans-serif-narrow: $sans-serif !default;
+$serif: $sans-serif !default;
+$monospace: "Fragment Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !default;
+
+$global-font-family: $sans-serif !default;
+$header-font-family: $sans-serif !default;
+$caption-font-family: $sans-serif !default;
+
+/* Surfaces & Ink */
+$background-color: #ffffff !default;
+$code-background-color: #f5f5f4 !default;
+$code-background-color-dark: #111111 !default;
+$text-color: #111111 !default;
+$muted-text-color: #6b6b6b !default;
+$border-color: #eaeaea !default;
+$form-background-color: #f2f2f2 !default;
+$footer-background-color: #f2f2f2 !default;
+
+/* Core & Semantic Colors (zero purple) */
+$primary-color: #111111 !default;
+$success-color: #33863a !default;
+$warning-color: #c88700 !default;
+$danger-color: #c72827 !default;
+$info-color: #57534d !default;
+$focus-color: #111111 !default;
+$active-color: #f2f2f2 !default;
+
+/* Links & Masthead */
+$link-color: #111111 !default;
+$link-color-hover: #57534d !default;
+$link-color-visited: #111111 !default;
+$masthead-link-color: #6b6b6b !default;
+$masthead-link-color-hover: #111111 !default;
+$navicon-link-color-hover: #111111 !default;
+
+/* Notices */
+$notice-background-mix: 92% !default;
+$code-notice-background-mix: 95% !default;
+
+/* Border radius & motion */
+$border-radius: 6px !default;
+$box-shadow: 0 1px 2px rgba(28, 25, 23, 0.06) !default;
+
+/* Runlayer dark syntax highlighting (base16, zero purple) */
+$base00: #111111 !default; // background
+$base01: #1c1917 !default; // lighter bg
+$base02: #2c2926 !default; // selection
+$base03: #8f8f8f !default; // comments
+$base04: #a8a29e !default; // dark fg
+$base05: #f2f2f2 !default; // default fg
+$base06: #fafaf9 !default; // light fg
+$base07: #ffffff !default; // brightest fg
+$base08: #e07a5f !default; // variables / deletions (warm terracotta)
+$base09: #d9a441 !default; // numbers / constants (warm ochre)
+$base0a: #e8c97a !default; // classes / search (soft gold)
+$base0b: #82b385 !default; // strings / insertions (muted sage)
+$base0c: #9ab3c7 !default; // regex / support (cool slate)
+$base0d: #d6d3d1 !default; // functions / methods (warm stone)
+$base0e: #c8a252 !default; // keywords (muted brass — replaces purple)
+$base0f: #a48977 !default; // deprecated / embedded (warm bronze)

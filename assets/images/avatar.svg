@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Thomas Kirk monogram">
+  <rect width="240" height="240" fill="#111111"/>
+  <line x1="36" y1="184" x2="204" y2="184" stroke="#2c2926" stroke-width="2"/>
+  <line x1="36" y1="56" x2="204" y2="56" stroke="#2c2926" stroke-width="2"/>
+  <text x="50%" y="52%" dominant-baseline="middle" text-anchor="middle" fill="#f2f2f2" font-family="system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="78" font-weight="400" letter-spacing="-4">TK</text>
+</svg>

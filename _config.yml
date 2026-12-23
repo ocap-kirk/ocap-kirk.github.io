@@ -1,0 +1,121 @@
+# Site settings
+title: "Thomas Kirk"
+subtitle: "Director of Field Engineering, Runlayer"
+name: "Thomas Kirk"
+description: >-
+  Personal site and notes from Thomas Kirk, Director of Field Engineering at Runlayer.
+url: "https://ocap-kirk.github.io" # Switch to "https://thomaskirk.io" once custom domain DNS is live
+baseurl: ""
+repository: "ocap-kirk/ocap-kirk.github.io"
+locale: "en-US"
+
+# Theme & Skin
+theme: minimal-mistakes-jekyll
+minimal_mistakes_skin: "runlayer"
+
+# Search
+search: true
+search_full_content: true
+
+# Build settings
+markdown: kramdown
+permalink: /:categories/:title/
+paginate: 8
+paginate_path: /page:num/
+timezone: America/New_York
+
+include:
+  - _pages
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor/
+  - .bundle/
+
+# Plugins
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-gist
+  - jekyll-feed
+  - jemoji
+  - jekyll-include-cache
+
+# Author profile (sidebar)
+author:
+  name: "Thomas Kirk"
+  avatar: "/assets/images/avatar.svg"
+  bio: "Director of Field Engineering at Runlayer. Helping teams ship and govern AI in production."
+  location: ""
+  links:
+    - label: "Runlayer"
+      icon: "fas fa-fw fa-arrow-up-right-from-square"
+      url: "https://www.runlayer.com"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/ocap-kirk"
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:thomas@runlayer.com"
+
+# Footer
+footer:
+  links:
+    - label: "Runlayer"
+      icon: "fas fa-fw fa-arrow-up-right-from-square"
+      url: "https://www.runlayer.com"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/ocap-kirk"
+
+# Defaults
+defaults:
+  # _posts
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      comments: false
+      share: false
+      related: true
+      show_date: true
+  # _pages
+  - scope:
+      path: "_pages"
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+
+# Archives
+category_archive:
+  type: liquid
+  path: /categories/
+tag_archive:
+  type: liquid
+  path: /tags/
+
+# Kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: highlight
+    span:
+      line_numbers: false
+    block:
+      line_numbers: false
+
+# Sass
+sass:
+  sass_dir: _sass
+  style: compressed
+
+# Atom feed
+atom_feed:
+  hide: false
